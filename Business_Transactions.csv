@@ -1,0 +1,12 @@
+id,type,amount,category,payment_mode,date,description
+1,Income,8560.0,wholesale_sales,cash,2026-03-14,Customer Buy Products In Bulb Quantity
+2,Income,4510.0,retail_sales,cash,2026-03-14,Purchase Produucts 
+3,Income,5450.0,custom_orders,net_banking,2026-03-14,Custom_orders by Customer
+5,Income,6514.0,credit_payment,net_banking,2026-03-14,Receving the Payment for Pending Bill
+7,Expense,2100.0,shop_rent,cash,2026-03-14,Sho Rent Paid
+8,Expense,2500.0,shop_maintenance,cash,2026-03-15,Paid Money For Shop Maintenance
+9,Expense,7500.0,staff_salary,cash,2026-03-15,Paid  Staff Salary 
+11,Expense,2100.0,electricity_bill,net_banking,2026-03-17 00:00:00,Paid the Electrcity Bill
+12,Income,4650.0,online_sales,cash,2026-03-17 00:00:00,Online Purchase
+13,Income,2100.0,retail_sales,cash,2026-03-18 00:00:00,Purchase 
+14,Income,7865.0,retail_sales,cash,2026-03-18 00:00:00,Purchase
